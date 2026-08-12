@@ -1,0 +1,16 @@
+# Núcleo — obligatorio
+pymupdf>=1.24
+
+# OCR incluido: lee PDFs escaneados sin instalar nada externo.
+# Los modelos viajan dentro del paquete (~15 MB) y corren en local.
+# Devuelve el texto sin acentos; para acentos, instala Tesseract aparte
+# con "Instalar OCR.bat".
+rapidocr-onnxruntime>=1.3
+pillow>=10.0
+numpy>=1.24
+
+# Puente a Tesseract (opcional; solo se usa si Tesseract está instalado)
+pytesseract>=0.3.10
+
+# Arrastrar y soltar en la ventana (opcional)
+tkinterdnd2>=0.4

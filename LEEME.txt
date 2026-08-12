@@ -1,0 +1,92 @@
+PDF a Markdown y Texto
+======================
+
+Convierte archivos PDF a texto (.txt) y a Markdown (.md) conservando
+titulos, listas, tablas e imagenes. Funciona sin conexion: ningun
+archivo sale de tu equipo.
+
+
+COMO EMPEZAR (dos pasos, una sola vez el primero)
+-------------------------------------------------
+
+  1. Doble clic en   Instalar.bat
+  2. Doble clic en   PDF a Markdown y Texto.bat
+
+De ahi en adelante, solo el paso 2.
+
+Para probar que todo funciona, arrastra a la ventana el archivo
+ejemplo\documento_de_prueba.pdf y pulsa Convertir.
+
+
+LOS BOTONES
+-----------
+
+  Explorar         agrega PDFs a la lista
+  Convertir        procesa la lista (doble clic en uno = solo ese)
+  Guardar          escribe los cambios que hiciste en la vista previa
+  Exportar         guarda una copia donde tu elijas
+  Ubicar archivo   abre el Explorador de Windows en ese archivo
+
+
+DONDE QUEDAN LOS ARCHIVOS
+-------------------------
+
+Junto al PDF original, con el mismo nombre y extension .md o .txt.
+Las imagenes van a una subcarpeta llamada "assets". Si prefieres otra
+carpeta, desmarca "Guardar junto al PDF original" en Opciones.
+
+
+DOCUMENTOS ESCANEADOS
+---------------------
+
+Si el PDF es una foto o escaneo de la hoja, no contiene texto que
+copiar. La aplicacion lo detecta sola y lo lee con reconocimiento
+optico (OCR). Eso YA FUNCIONA desde el primer momento: el motor
+viene incluido, no hay que instalar nada aparte.
+
+Ese motor incluido tiene una sola pega: devuelve el texto sin
+acentos ("evaluacion" en vez de "evaluacion" con tilde).
+
+Si necesitas los acentos, ejecuta:
+
+    Instalar OCR.bat
+
+Eso agrega Tesseract, que si los conserva. Es opcional; la
+aplicacion elige sola el mejor motor disponible.
+
+Prueba con ejemplo\documento_escaneado.pdf.
+
+
+TEXTO DENTRO DE LAS IMAGENES
+----------------------------
+
+Si un PDF normal contiene una captura de pantalla, un plano o un
+grafico con texto, ese texto tambien se lee. Aparece debajo de la
+imagen, en un recuadro citado.
+
+Viene activado. Si el documento trae muchas imagenes y quieres que
+vaya mas rapido, desmarca "Leer el texto dentro de las imagenes"
+en Opciones.
+
+Prueba con ejemplo\documento_con_figura.pdf.
+
+
+SI ALGO FALLA
+-------------
+
+Doble clic en   Comprobar instalacion.bat
+Ese diagnostico dice exactamente que falta.
+
+
+OTRAS FORMAS DE USARLO
+----------------------
+
+  Instalar OCR.bat       agrega Tesseract para conservar acentos
+  Crear ejecutable.bat   genera un .exe portable, sin necesidad de
+                         Python en el equipo donde se use
+  cli.py                 version de linea de comandos, para lotes
+                         grandes o tareas programadas
+  README.md              documentacion tecnica completa
+
+No muevas ni renombres la carpeta "pdf2md": ahi vive el motor de
+conversion.
